@@ -36,6 +36,8 @@
   "mobileTopRow": 29,
   "needsErrorInfo": false,
   "onClick": "{{\n  (async () => {\n    if (!Date_Abs_Debut.formattedDate || !Sel_Type_Abs.selectedOptionValue) {\n      showAlert('Veuillez renseigner la date et le type d\\'absence.', 'warning');\n      return;\n    }\n    try {\n      await Send_Demande_Absence.run();\n      showAlert('✅ Demande envoyée !', 'success');\n      await Get_Mes_Demandes.run();\n      await storeValue('ecran', 'ACCUEIL');\n    } catch (err) {\n      showAlert('Erreur : ' + (err.message || err), 'error');\n    }\n  })()\n}}",
+  "originalBottomRow": 41,
+  "originalTopRow": 37,
   "parentColumnSpace": 6.21875,
   "parentId": "lb7noqju68",
   "parentRowSpace": 10,

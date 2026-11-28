@@ -48,6 +48,8 @@
   "mobileRightColumn": 21,
   "mobileTopRow": 5,
   "needsErrorInfo": false,
+  "originalBottomRow": 12,
+  "originalTopRow": 5,
   "parentColumnSpace": 6.21875,
   "parentId": "lb7noqju68",
   "parentRowSpace": 10,

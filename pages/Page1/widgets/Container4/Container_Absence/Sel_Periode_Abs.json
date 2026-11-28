@@ -51,6 +51,8 @@
   "needsErrorInfo": false,
   "optionLabel": "label",
   "optionValue": "value",
+  "originalBottomRow": 29,
+  "originalTopRow": 22,
   "parentColumnSpace": 6.21875,
   "parentId": "lb7noqju68",
   "parentRowSpace": 10,

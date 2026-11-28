@@ -36,6 +36,8 @@
   "mobileTopRow": 45,
   "needsErrorInfo": false,
   "onClick": "{{\n  (async () => {\n    if (!Date_Corr.formattedDate) {\n      showAlert('Veuillez sélectionner une date.', 'warning');\n      return;\n    }\n    if (!Inp_Corr_Matin.text && !Inp_Corr_DebPause.text && !Inp_Corr_FinPause.text && !Inp_Corr_Soir.text) {\n      showAlert('Renseignez au moins une heure à corriger.', 'warning');\n      return;\n    }\n    try {\n      await Send_Demande_Correction.run();\n      showAlert('✅ Demande de correction transmise !', 'success');\n      await Get_Mes_Demandes.run();\n      await storeValue('ecran', 'ACCUEIL');\n    } catch (err) {\n      showAlert('Erreur : ' + (err.message || err), 'error');\n    }\n  })()\n}}",
+  "originalBottomRow": 50,
+  "originalTopRow": 45,
   "parentColumnSpace": 6.21875,
   "parentId": "2cqkjbvqux",
   "parentRowSpace": 10,
