@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 30,
+  "bottomRow": 32,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -34,8 +34,8 @@
   "mobileRightColumn": 39,
   "mobileTopRow": 14,
   "needsErrorInfo": false,
-  "originalBottomRow": 31,
-  "originalTopRow": 26,
+  "originalBottomRow": 32,
+  "originalTopRow": 27,
   "overflow": "NONE",
   "parentColumnSpace": 6.53125,
   "parentId": "nv2yc49i8f",
@@ -47,7 +47,7 @@
   "text": "Retards / Injustifiés (Depuis janv. {{ moment().format('YYYY') }}) : {{\n  (() => {\n    const hms = String(Get_Mon_Compteur.data[0]?.total_heures_injustifiees_hms || \"0:00:00\").trim();\n    const estPositif = hms !== \"\" && hms !== \"0:00:00\" && hms !== \"00:00:00\" && !hms.startsWith(\"-\");\n    const color = estPositif ? \"#dc2626\" : \"#18181b\";\n    return `<span style=\"color: ${color};\">${hms}</span>`;\n  })()\n}}",
   "textAlign": "CENTER",
   "textColor": "",
-  "topRow": 25,
+  "topRow": 27,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
